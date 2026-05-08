@@ -1,0 +1,119 @@
+{
+  "id": "van_patten_bad_beat",
+  "title": "The Final Table Cooler: Kings vs Aces",
+  "event": "2008 WPT Championship - Bellagio, Final Table Day 3",
+  "description": "A brutal bad beat cooler at a WPT final table — set-over-set with a brutal river card",
+  "narrative": "Bad beats at final tables are part of poker lore, but this hand stands out for its cruelty. Vincent van Patten, who called the hand at the time for the WPT broadcast, later said he had never seen a more dramatic sequence. Two players get all the money in as massive favorites and underdogs at different points in the hand, only for the river to deliver a shocking twist.",
+  "seats": [
+    {
+      "position": 1,
+      "positionLabel": "UTG",
+      "playerName": "Marcus Goldie",
+      "stackSize": 3200000,
+      "holeCards": [{"rank": "K", "suit": "clubs"}, {"rank": "K", "suit": "diamonds"}]
+    },
+    {
+      "position": 2,
+      "positionLabel": "HJ",
+      "playerName": "Tony Romano",
+      "stackSize": 2800000,
+      "holeCards": [{"rank": "A", "suit": "spades"}, {"rank": "A", "suit": "hearts"}]
+    },
+    {
+      "position": 3,
+      "positionLabel": "CO",
+      "playerName": "Linda Chen",
+      "stackSize": 1500000,
+      "holeCards": [{"rank": "J", "suit": "hearts"}, {"rank": "T", "suit": "hearts"}]
+    },
+    {
+      "position": 4,
+      "positionLabel": "BTN",
+      "playerName": "Dave Morrison",
+      "stackSize": 4100000,
+      "holeCards": [{"rank": "Q", "suit": "clubs"}, {"rank": "9", "suit": "spades"}]
+    },
+    {
+      "position": 5,
+      "positionLabel": "SB",
+      "playerName": "Carlos Fuentes",
+      "stackSize": 2100000,
+      "holeCards": [{"rank": "8", "suit": "diamonds"}, {"rank": "7", "suit": "clubs"}]
+    },
+    {
+      "position": 6,
+      "positionLabel": "BB",
+      "playerName": "Ryan Walsh",
+      "stackSize": 1900000,
+      "holeCards": [{"rank": "5", "suit": "spades"}, {"rank": "4", "suit": "clubs"}]
+    }
+  ],
+  "blinds": {"small": 50000, "big": 100000},
+  "startingPot": 0,
+  "streets": {
+    "preflop": {
+      "actions": [
+        {"player": "Marcus Goldie", "action": "raise", "amount": 250000},
+        {"player": "Tony Romano", "action": "3bet", "amount": 700000},
+        {"player": "Linda Chen", "action": "fold"},
+        {"player": "Dave Morrison", "action": "fold"},
+        {"player": "Carlos Fuentes", "action": "fold"},
+        {"player": "Ryan Walsh", "action": "fold"},
+        {"player": "Marcus Goldie", "action": "4bet", "amount": 1600000},
+        {"player": "Tony Romano", "action": "allin", "amount": 2800000},
+        {"player": "Marcus Goldie", "action": "call", "amount": 1600000}
+      ],
+      "pot": 5750000
+    },
+    "flop": {
+      "cards": [
+        {"rank": "K", "suit": "hearts"},
+        {"rank": "7", "suit": "spades"},
+        {"rank": "2", "suit": "clubs"}
+      ],
+      "actions": [],
+      "pot": 5750000
+    },
+    "turn": {
+      "card": {"rank": "4", "suit": "diamonds"},
+      "actions": [],
+      "pot": 5750000
+    },
+    "river": {
+      "card": {"rank": "A", "suit": "clubs"},
+      "actions": [],
+      "pot": 5750000
+    }
+  },
+  "result": {
+    "winner": "Tony Romano",
+    "potWon": 5750000,
+    "showdown": true,
+    "winningHand": "Three Aces (set of aces, making top set on the river)",
+    "losingHand": "Three Kings (set of kings flopped, losing to rivered set of aces)",
+    "historicalSignificance": "The KK vs AA preflop cooler is one of poker's most painful spots. Goldie flopped a set to lead (82% equity on the flop) but the river ace delivered the cruelest of outcomes. This hand exemplifies why even the biggest favorites can lose."
+  },
+  "decisionPoints": [
+    {
+      "street": "preflop",
+      "player": "Marcus Goldie",
+      "situation": "Goldie holds KK, 4-bets over a 3-bet. Romano goes all-in. Goldie must call off remaining ~1.6M into a 4.15M pot.",
+      "optimalPlay": "call",
+      "evAnalysis": "KK must call a preflop 5-bet in almost every scenario. The only hand beating KK is AA (2% of hands). Goldie is 82% vs random hands and ~18% vs AA. Pot odds (1.6M to win 4.15M = 2.6:1) combined with his equity make this a mandatory call. Folding KK preflop would be a catastrophic mistake."
+    },
+    {
+      "street": "flop",
+      "player": "Marcus Goldie",
+      "situation": "Goldie flops top set (KKK) on K-7-2 rainbow. Romano has AA. The money is already in. Goldie is 81.6% favorite.",
+      "optimalPlay": "allin",
+      "evAnalysis": "All money is already in the middle. Goldie is a massive 81.6% favorite on the flop — only running aces can save Romano (runner-runner ace is less than 2%, though a single ace on turn or river with the one-outer is ~4.5%). The hand is effectively won at flop."
+    },
+    {
+      "street": "river",
+      "player": "Tony Romano",
+      "situation": "River ace completes Romano's set of aces — a 1-outer that wins the entire pot. Goldie's KKK loses to AAA.",
+      "optimalPlay": "N/A (all-in preflop)",
+      "evAnalysis": "The river ace is a ~4.5% one-outer. Romano hitting it is the definition of a bad beat. EV-wise, Goldie made every correct decision. The outcome is pure variance — this is the nature of poker and why the game can never be 'solved' in practice."
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "id": "moneymaker_bluff_2003",
+  "title": "Moneymaker's Legendary Bluff",
+  "event": "2003 WSOP Main Event Final Table",
+  "description": "Chris Moneymaker bluffs Sam Farha to win the WSOP championship",
+  "narrative": "This hand changed poker forever. An amateur accountant from Tennessee bluffed a professional poker player out of a massive pot at the final table of the World Series of Poker. Moneymaker had won his seat through a $39 online satellite and went on to win $2.5 million, sparking the global poker boom.",
+  "seats": [
+    {
+      "position": 1,
+      "positionLabel": "BTN/Dealer",
+      "playerName": "Sam Farha",
+      "stackSize": 5200000,
+      "holeCards": [{"rank": "J", "suit": "spades"}, {"rank": "9", "suit": "clubs"}]
+    },
+    {
+      "position": 2,
+      "positionLabel": "SB/BB",
+      "playerName": "Chris Moneymaker",
+      "stackSize": 7500000,
+      "holeCards": [{"rank": "K", "suit": "spades"}, {"rank": "7", "suit": "spades"}]
+    }
+  ],
+  "blinds": {"small": 150000, "big": 300000},
+  "startingPot": 0,
+  "streets": {
+    "preflop": {
+      "actions": [
+        {"player": "Sam Farha", "action": "raise", "amount": 600000},
+        {"player": "Chris Moneymaker", "action": "call", "amount": 600000}
+      ],
+      "pot": 1200000
+    },
+    "flop": {
+      "cards": [
+        {"rank": "9", "suit": "hearts"},
+        {"rank": "2", "suit": "spades"},
+        {"rank": "6", "suit": "spades"}
+      ],
+      "actions": [
+        {"player": "Chris Moneymaker", "action": "check"},
+        {"player": "Sam Farha", "action": "bet", "amount": 300000},
+        {"player": "Chris Moneymaker", "action": "call", "amount": 300000}
+      ],
+      "pot": 1800000
+    },
+    "turn": {
+      "card": {"rank": "8", "suit": "diamonds"},
+      "actions": [
+        {"player": "Chris Moneymaker", "action": "bet", "amount": 500000},
+        {"player": "Sam Farha", "action": "call", "amount": 500000}
+      ],
+      "pot": 2800000
+    },
+    "river": {
+      "card": {"rank": "3", "suit": "spades"},
+      "actions": [
+        {"player": "Chris Moneymaker", "action": "bet", "amount": 1200000},
+        {"player": "Sam Farha", "action": "fold"}
+      ],
+      "pot": 4000000
+    }
+  },
+  "result": {
+    "winner": "Chris Moneymaker",
+    "potWon": 4000000,
+    "showdown": false,
+    "historicalSignificance": "Moneymaker won the 2003 WSOP Main Event, triggering the poker boom and introducing millions worldwide to Texas Hold'em."
+  },
+  "decisionPoints": [
+    {
+      "street": "flop",
+      "player": "Chris Moneymaker",
+      "situation": "Checked to with a flush draw (Ks7s) on a 9h-2s-6s board; Farha bets 300k into 1.2M pot",
+      "optimalPlay": "call",
+      "evAnalysis": "With 9 flush outs plus overcards (if Ks is live), calling 300k to win 1.5M pot is highly profitable. Pot odds ~25%, equity ~30-35%. EV+."
+    },
+    {
+      "street": "turn",
+      "player": "Chris Moneymaker",
+      "situation": "8d falls — flush draw remains, but now open-ended straight draws exist. Moneymaker bets out of position.",
+      "optimalPlay": "bet",
+      "evAnalysis": "Semi-bluffing with strong equity (flush draw + two overcards) builds the pot and puts pressure on Farha's top pair. EV+ as a semi-bluff bet."
+    },
+    {
+      "street": "river",
+      "player": "Chris Moneymaker",
+      "situation": "3s completes the spade flush on the board — Moneymaker missed his flush draw (K7 is not the nuts). First to act with zero showdown value.",
+      "optimalPlay": "bet",
+      "evAnalysis": "With 0 showdown value, bluffing is mandatory. The spade completing on board makes it credible that Moneymaker flopped a flush draw and got there. A 120% pot-sized bet (1.2M into ~2.8M) needs only 43% fold equity to break even. Against Farha's J9, this is a correct bluff."
+    }
+  ]
+}

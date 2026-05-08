@@ -1,0 +1,127 @@
+{
+  "id": "rounders_reenactment",
+  "title": "The Setup: KK vs AA (Rounders-Inspired)",
+  "event": "Underground Game - New York City (Fictional, Inspired by Rounders 1998)",
+  "description": "A classic movie-style setup hand where the player holding Kings walks straight into Aces — just like the infamous scene with Teddy KGB",
+  "narrative": "In the 1998 film Rounders, Mike McDermott (Matt Damon) loses his entire bankroll when his pocket kings run into Teddy KGB's pocket aces. This hand pays tribute to that iconic setup — the kind of hand poker players call a 'cooler' because no amount of skill can save you. The player with Kings reads everything right, makes every correct play, and still loses. This is poker.",
+  "seats": [
+    {
+      "position": 1,
+      "positionLabel": "UTG",
+      "playerName": "Mike McD",
+      "stackSize": 30000,
+      "holeCards": [{"rank": "K", "suit": "spades"}, {"rank": "K", "suit": "clubs"}]
+    },
+    {
+      "position": 2,
+      "positionLabel": "HJ",
+      "playerName": "Worm",
+      "stackSize": 12000,
+      "holeCards": [{"rank": "T", "suit": "clubs"}, {"rank": "9", "suit": "clubs"}]
+    },
+    {
+      "position": 3,
+      "positionLabel": "CO",
+      "playerName": "Joey Knish",
+      "stackSize": 45000,
+      "holeCards": [{"rank": "A", "suit": "diamonds"}, {"rank": "Q", "suit": "hearts"}]
+    },
+    {
+      "position": 4,
+      "positionLabel": "BTN",
+      "playerName": "Teddy KGB",
+      "stackSize": 92000,
+      "holeCards": [{"rank": "A", "suit": "spades"}, {"rank": "A", "suit": "hearts"}]
+    },
+    {
+      "position": 5,
+      "positionLabel": "SB",
+      "playerName": "Petra",
+      "stackSize": 18000,
+      "holeCards": [{"rank": "7", "suit": "diamonds"}, {"rank": "6", "suit": "diamonds"}]
+    },
+    {
+      "position": 6,
+      "positionLabel": "BB",
+      "playerName": "Johnny Chan",
+      "stackSize": 55000,
+      "holeCards": [{"rank": "J", "suit": "spades"}, {"rank": "J", "suit": "clubs"}]
+    }
+  ],
+  "blinds": {"small": 300, "big": 600},
+  "startingPot": 0,
+  "streets": {
+    "preflop": {
+      "actions": [
+        {"player": "Mike McD", "action": "raise", "amount": 1800},
+        {"player": "Worm", "action": "fold"},
+        {"player": "Joey Knish", "action": "fold"},
+        {"player": "Teddy KGB", "action": "3bet", "amount": 5400},
+        {"player": "Petra", "action": "fold"},
+        {"player": "Johnny Chan", "action": "fold"},
+        {"player": "Mike McD", "action": "4bet", "amount": 14400},
+        {"player": "Teddy KGB", "action": "call", "amount": 14400}
+      ],
+      "pot": 29700
+    },
+    "flop": {
+      "cards": [
+        {"rank": "9", "suit": "spades"},
+        {"rank": "8", "suit": "clubs"},
+        {"rank": "K", "suit": "diamonds"}
+      ],
+      "actions": [
+        {"player": "Mike McD", "action": "bet", "amount": 15000},
+        {"player": "Teddy KGB", "action": "raise", "amount": 30600}
+      ],
+      "pot": 75300
+    },
+    "turn": {
+      "card": {"rank": "A", "suit": "clubs"},
+      "actions": [
+        {"player": "Mike McD", "action": "check"},
+        {"player": "Teddy KGB", "action": "bet", "amount": 600}
+      ],
+      "pot": 75900
+    },
+    "river": {
+      "card": {"rank": "5", "suit": "hearts"},
+      "actions": [
+        {"player": "Mike McD", "action": "allin", "amount": 0},
+        {"player": "Teddy KGB", "action": "call", "amount": 0}
+      ],
+      "pot": 75900
+    }
+  },
+  "result": {
+    "winner": "Teddy KGB",
+    "potWon": 75900,
+    "showdown": true,
+    "winningHand": "Set of Aces (AAA with K-9 board — turned top set)",
+    "losingHand": "Set of Kings (KKK flopped, but crushed by turn ace giving Teddy top set)",
+    "historicalSignificance": "This hand type — KK vs AA in a 4-bet pot — is one of the most romanticized coolers in poker. Rounders brought it to mainstream culture and introduced a generation to the beauty and brutality of poker. 'I'm not going anywhere. I'm not going anywhere.'"
+  },
+  "decisionPoints": [
+    {
+      "street": "preflop",
+      "player": "Mike McD",
+      "situation": "Mike holds KK in early position. Teddy 3-bets from the button. Mike 4-bets.",
+      "optimalPlay": "4bet",
+      "evAnalysis": "4-betting KK vs a button 3-bet is standard. KK is a 2nd-best hand, but folding or just calling 4-bets with KK is too passive. KK has 82% equity against most 3-bet ranges (excluding AA). The 4-bet is mandatory to build the pot."
+    },
+    {
+      "street": "flop",
+      "player": "Mike McD",
+      "situation": "Flop: K-9-8 — Mike flops top set. Teddy calls the 4-bet. Mike bets for value.",
+      "optimalPlay": "bet",
+      "evAnalysis": "Flopping top set on a wet board demands immediate action. The board has straight and flush potential. Betting 50% pot for value is standard. Mike has the best possible hand at this point."
+    },
+    {
+      "street": "turn",
+      "player": "Mike McD",
+      "situation": "Turn ace falls. Teddy now has top set (AAA). Mike checks, Teddy bets only 600 into 75k pot (the famous Oreo cookie tell).",
+      "optimalPlay": "call",
+      "evAnalysis": "The min-bet on the turn is a classic 'feeler' or 'inducement' play — Teddy is slow-playing his now top set. Mike should recognize the tiny bet as suspicious but his set of kings still has value. The tell Mike misses: the turn ace was the only card that could destroy him, and KGB is now betting tiny."
+    }
+  ]
+}

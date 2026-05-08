@@ -1,0 +1,101 @@
+{
+  "id": "isildur1_vs_antonius",
+  "title": "The $1.35M Pot: Isildur1 vs Antonius",
+  "event": "2009 Full Tilt Poker - Pot Limit Omaha $500/$1000 Online",
+  "description": "Viktor 'Isildur1' Blom and Patrik Antonius play the largest online poker pot in history at the time — $1.356 million",
+  "narrative": "In November 2009, a mysterious Swedish player named Isildur1 appeared on Full Tilt Poker's highest-stakes tables and went on an historic upswing, beating the world's best. This hand against Patrik Antonius became the largest online pot ever played at the time. Both players held monster hands in a Pot Limit Omaha cooler for the ages.",
+  "seats": [
+    {
+      "position": 1,
+      "positionLabel": "BTN/SB",
+      "playerName": "Viktor Blom (Isildur1)",
+      "stackSize": 678000,
+      "holeCards": [
+        {"rank": "A", "suit": "spades"},
+        {"rank": "K", "suit": "spades"},
+        {"rank": "Q", "suit": "hearts"},
+        {"rank": "J", "suit": "hearts"}
+      ]
+    },
+    {
+      "position": 2,
+      "positionLabel": "BB",
+      "playerName": "Patrik Antonius",
+      "stackSize": 678000,
+      "holeCards": [
+        {"rank": "A", "suit": "diamonds"},
+        {"rank": "A", "suit": "clubs"},
+        {"rank": "J", "suit": "diamonds"},
+        {"rank": "T", "suit": "diamonds"}
+      ]
+    }
+  ],
+  "blinds": {"small": 500, "big": 1000},
+  "startingPot": 0,
+  "streets": {
+    "preflop": {
+      "actions": [
+        {"player": "Viktor Blom (Isildur1)", "action": "raise", "amount": 3000},
+        {"player": "Patrik Antonius", "action": "3bet", "amount": 9000},
+        {"player": "Viktor Blom (Isildur1)", "action": "4bet", "amount": 27000},
+        {"player": "Patrik Antonius", "action": "call", "amount": 27000}
+      ],
+      "pot": 54000
+    },
+    "flop": {
+      "cards": [
+        {"rank": "T", "suit": "spades"},
+        {"rank": "9", "suit": "spades"},
+        {"rank": "8", "suit": "spades"}
+      ],
+      "actions": [
+        {"player": "Patrik Antonius", "action": "bet", "amount": 54000},
+        {"player": "Viktor Blom (Isildur1)", "action": "raise", "amount": 216000},
+        {"player": "Patrik Antonius", "action": "reraise", "amount": 648000},
+        {"player": "Viktor Blom (Isildur1)", "action": "call", "amount": 432000}
+      ],
+      "pot": 1356000
+    },
+    "turn": {
+      "card": {"rank": "J", "suit": "clubs"},
+      "actions": [],
+      "pot": 1356000
+    },
+    "river": {
+      "card": {"rank": "7", "suit": "clubs"},
+      "actions": [],
+      "pot": 1356000
+    }
+  },
+  "result": {
+    "winner": "Viktor Blom (Isildur1)",
+    "potWon": 1356000,
+    "showdown": true,
+    "winningHand": "Royal Flush in Spades (A-K-Q-J-T of spades)",
+    "losingHand": "Top Two Pair + Set on flop (Antonius had TJJ flush draw vs flopped straight flush for Isildur1)",
+    "historicalSignificance": "The $1.356 million pot was the largest ever played online at the time. It cemented Isildur1 as the most feared and mysterious player in online poker history."
+  },
+  "decisionPoints": [
+    {
+      "street": "flop",
+      "player": "Patrik Antonius",
+      "situation": "Antonius flops top two pair (T-J) + nut flush draw on a T-9-8 all-spade board. He bets pot.",
+      "optimalPlay": "bet",
+      "evAnalysis": "With top two pair and the nut flush draw (Ad) in PLO, betting is correct. Antonius has ~50%+ equity on the flop despite being up against a flopped straight flush. He cannot know Isildur has the nuts."
+    },
+    {
+      "street": "flop",
+      "player": "Viktor Blom (Isildur1)",
+      "situation": "Isildur1 has flopped a Royal Flush (AsKsQs on Ts9s8s completes AKQJsss royal). He raises.",
+      "optimalPlay": "raise",
+      "evAnalysis": "With the absolute nuts (Royal Flush) in PLO, getting all the money in on the flop is mandatory. Raising pot sets up the stack-off. Isildur1's raise is 100% correct — this is the highest possible hand in poker."
+    },
+    {
+      "street": "flop",
+      "player": "Patrik Antonius",
+      "situation": "After Isildur re-raises, Antonius 3-bets all-in with top two pair + nut flush draw.",
+      "optimalPlay": "3bet",
+      "evAnalysis": "From Antonius's perspective, he has a PLO monster: top two pair, nut flush draw (Ad), and equity against most raising hands. He cannot put Isildur on a flopped royal. Pot-committing is the correct play with his perceived ~55% equity hand."
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "durrr_challenge_2009",
+  "title": "Dwan's Durrr Challenge Mega-Bluff",
+  "event": "2009 Durrrr Challenge - Full Tilt Poker (Hand #1,247)",
+  "description": "Tom Dwan executes a massive 3-barrel bluff against Patrik Antonius in the famous Durrrr Challenge",
+  "narrative": "Tom Dwan famously challenged any poker player in the world to a $200 buy-in heads-up match, offering $1.5M if they won. Patrik Antonius accepted. This hand from the challenge showcases Dwan's fearless triple-barrel bluffing style — betting all three streets with nothing but a busted draw and sheer aggression. Antonius ultimately made a hero fold, and Dwan dragged a six-figure pot.",
+  "seats": [
+    {
+      "position": 1,
+      "positionLabel": "BTN/SB",
+      "playerName": "Tom Dwan (durrr)",
+      "stackSize": 192500,
+      "holeCards": [{"rank": "A", "suit": "clubs"}, {"rank": "4", "suit": "diamonds"}]
+    },
+    {
+      "position": 2,
+      "positionLabel": "BB",
+      "playerName": "Patrik Antonius",
+      "stackSize": 207500,
+      "holeCards": [{"rank": "K", "suit": "clubs"}, {"rank": "T", "suit": "hearts"}]
+    }
+  ],
+  "blinds": {"small": 500, "big": 1000},
+  "startingPot": 0,
+  "streets": {
+    "preflop": {
+      "actions": [
+        {"player": "Tom Dwan (durrr)", "action": "raise", "amount": 3000},
+        {"player": "Patrik Antonius", "action": "3bet", "amount": 9500},
+        {"player": "Tom Dwan (durrr)", "action": "call", "amount": 9500}
+      ],
+      "pot": 19000
+    },
+    "flop": {
+      "cards": [
+        {"rank": "J", "suit": "clubs"},
+        {"rank": "8", "suit": "clubs"},
+        {"rank": "2", "suit": "hearts"}
+      ],
+      "actions": [
+        {"player": "Patrik Antonius", "action": "bet", "amount": 14000},
+        {"player": "Tom Dwan (durrr)", "action": "call", "amount": 14000}
+      ],
+      "pot": 47000
+    },
+    "turn": {
+      "card": {"rank": "3", "suit": "spades"},
+      "actions": [
+        {"player": "Patrik Antonius", "action": "bet", "amount": 35000},
+        {"player": "Tom Dwan (durrr)", "action": "raise", "amount": 97000},
+        {"player": "Patrik Antonius", "action": "call", "amount": 62000}
+      ],
+      "pot": 241000
+    },
+    "river": {
+      "card": {"rank": "5", "suit": "hearts"},
+      "actions": [
+        {"player": "Patrik Antonius", "action": "check"},
+        {"player": "Tom Dwan (durrr)", "action": "bet", "amount": 183000},
+        {"player": "Patrik Antonius", "action": "fold"}
+      ],
+      "pot": 424000
+    }
+  },
+  "result": {
+    "winner": "Tom Dwan (durrr)",
+    "potWon": 424000,
+    "showdown": false,
+    "historicalSignificance": "This hand perfectly encapsulates Dwan's reckless-seeming but mathematically sound hyper-aggressive style that made him one of the most feared online poker players of all time."
+  },
+  "decisionPoints": [
+    {
+      "street": "flop",
+      "player": "Tom Dwan (durrr)",
+      "situation": "Dwan holds Ac4c on a Jc-8c-2h board — nut flush draw. Antonius continuation-bets into Dwan.",
+      "optimalPlay": "call",
+      "evAnalysis": "Calling with the nut flush draw is correct. Dwan has 9 clean outs to the nuts. Pot odds: 14k into 33k = 42% call, equity ~36% on the flop + implied odds on a wet board. Floating with backdoor equity makes calling > folding."
+    },
+    {
+      "street": "turn",
+      "player": "Tom Dwan (durrr)",
+      "situation": "Turn 3s misses Dwan's flush draw. Antonius fires again. Dwan raises with ace-high and no equity.",
+      "optimalPlay": "raise",
+      "evAnalysis": "Dwan's raise is a pure bluff semi-disguised as a value raise. It represents sets, two pair, or turned straights. Against Antonius's likely KT/KJ type hands, this puts maximum pressure. The raise needs ~45% fold equity to break even. Expected value is positive given Antonius's capped range."
+    },
+    {
+      "street": "river",
+      "player": "Tom Dwan (durrr)",
+      "situation": "River 5h is a total blank. Antonius checks. Dwan fires an overbet jam (183k into 241k pot).",
+      "optimalPlay": "bet",
+      "evAnalysis": "With zero showdown value, bluffing is the only option. The overbet is strategically optimal: it polarizes Dwan's range (representing sets/straights) and maximizes fold equity. An 76% pot-sized bet requires Antonius to fold ~43% of the time. KT has very little showdown value against Dwan's raising range."
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "id": "negreanu_quads_2013",
+  "title": "Negreanu's Quads: The Perfect Read",
+  "event": "2013 Big Game - PokerStars Big Game TV Cash Game",
+  "description": "Daniel Negreanu flops quads and masterfully extracts maximum value from a flopped flush",
+  "narrative": "In one of the most remarkable sequences ever captured on TV poker, Negreanu flops quad nines against a player who flopped the nut flush. With an uncanny ability to put his opponents on exact hands, Negreanu slows down at precisely the right moments to keep his opponent in the pot, extracting every possible chip.",
+  "seats": [
+    {
+      "position": 1,
+      "positionLabel": "UTG",
+      "playerName": "Daniel Negreanu",
+      "stackSize": 285000,
+      "holeCards": [{"rank": "9", "suit": "diamonds"}, {"rank": "9", "suit": "clubs"}]
+    },
+    {
+      "position": 2,
+      "positionLabel": "HJ",
+      "playerName": "Gabe Kaplan",
+      "stackSize": 210000,
+      "holeCards": [{"rank": "K", "suit": "hearts"}, {"rank": "Q", "suit": "hearts"}]
+    },
+    {
+      "position": 3,
+      "positionLabel": "CO",
+      "playerName": "Lex Veldhuis",
+      "stackSize": 195000,
+      "holeCards": [{"rank": "A", "suit": "hearts"}, {"rank": "J", "suit": "hearts"}]
+    },
+    {
+      "position": 4,
+      "positionLabel": "BTN",
+      "playerName": "Tom Dwan",
+      "stackSize": 320000,
+      "holeCards": [{"rank": "6", "suit": "spades"}, {"rank": "5", "suit": "spades"}]
+    },
+    {
+      "position": 5,
+      "positionLabel": "SB",
+      "playerName": "Phil Laak",
+      "stackSize": 150000,
+      "holeCards": [{"rank": "2", "suit": "clubs"}, {"rank": "2", "suit": "hearts"}]
+    },
+    {
+      "position": 6,
+      "positionLabel": "BB",
+      "playerName": "Antonio Esfandiari",
+      "stackSize": 240000,
+      "holeCards": [{"rank": "7", "suit": "clubs"}, {"rank": "8", "suit": "clubs"}]
+    }
+  ],
+  "blinds": {"small": 1000, "big": 2000},
+  "startingPot": 0,
+  "streets": {
+    "preflop": {
+      "actions": [
+        {"player": "Daniel Negreanu", "action": "raise", "amount": 5000},
+        {"player": "Gabe Kaplan", "action": "fold"},
+        {"player": "Lex Veldhuis", "action": "call", "amount": 5000},
+        {"player": "Tom Dwan", "action": "fold"},
+        {"player": "Phil Laak", "action": "fold"},
+        {"player": "Antonio Esfandiari", "action": "fold"}
+      ],
+      "pot": 12000
+    },
+    "flop": {
+      "cards": [
+        {"rank": "9", "suit": "hearts"},
+        {"rank": "9", "suit": "spades"},
+        {"rank": "3", "suit": "hearts"}
+      ],
+      "actions": [
+        {"player": "Daniel Negreanu", "action": "check"},
+        {"player": "Lex Veldhuis", "action": "bet", "amount": 8000},
+        {"player": "Daniel Negreanu", "action": "call", "amount": 8000}
+      ],
+      "pot": 28000
+    },
+    "turn": {
+      "card": {"rank": "7", "suit": "hearts"},
+      "actions": [
+        {"player": "Daniel Negreanu", "action": "check"},
+        {"player": "Lex Veldhuis", "action": "bet", "amount": 20000},
+        {"player": "Daniel Negreanu", "action": "call", "amount": 20000}
+      ],
+      "pot": 68000
+    },
+    "river": {
+      "card": {"rank": "2", "suit": "clubs"},
+      "actions": [
+        {"player": "Daniel Negreanu", "action": "bet", "amount": 55000},
+        {"player": "Lex Veldhuis", "action": "raise", "amount": 162000},
+        {"player": "Daniel Negreanu", "action": "call", "amount": 107000}
+      ],
+      "pot": 392000
+    }
+  },
+  "result": {
+    "winner": "Daniel Negreanu",
+    "potWon": 392000,
+    "showdown": true,
+    "winningHand": "Four Nines (9999 with 2 kicker)",
+    "losingHand": "Nut Flush (Ace-high hearts)",
+    "historicalSignificance": "Negreanu's slow-play of quads against a flopped nut flush is considered one of the most masterful value extraction sequences in televised poker history."
+  },
+  "decisionPoints": [
+    {
+      "street": "flop",
+      "player": "Daniel Negreanu",
+      "situation": "Flopped quads (9999) on a Jh-9h-3h board. Veldhuis has the nut flush draw (or possibly made flush). Negreanu checks.",
+      "optimalPlay": "check",
+      "evAnalysis": "Checking quads allows the flush draw/made flush to bet. Raising flop risks ending the action. EV of check-call > check-raise given the wet board — keep Veldhuis in."
+    },
+    {
+      "street": "turn",
+      "player": "Daniel Negreanu",
+      "situation": "7h completes many flush draws. Veldhuis now likely has a made flush. Negreanu checks again.",
+      "optimalPlay": "check",
+      "evAnalysis": "Quads are invincible. Checking the turn again maximizes EV by allowing Veldhuis to continue betting with what he believes is the best hand. A bet risks shutting down action."
+    },
+    {
+      "street": "river",
+      "player": "Daniel Negreanu",
+      "situation": "River blanks. Negreanu leads for 55k into 68k. Veldhuis re-raises to 162k with the nut flush.",
+      "optimalPlay": "call",
+      "evAnalysis": "After Veldhuis re-raises the river bet, a smooth call with quads is correct — re-raising could fold out all bluffs, but Veldhuis will not fold the nut flush. Calling extracts max value as Veldhuis is committed."
+    }
+  ]
+}

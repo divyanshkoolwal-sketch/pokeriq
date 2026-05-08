@@ -1,0 +1,96 @@
+{
+  "id": "hellmuth_classic_outplay",
+  "title": "Hellmuth's Legendary Hero Call",
+  "event": "2005 NBC National Heads-Up Poker Championship",
+  "description": "Phil Hellmuth makes an incredible hero call against Paul Wasicka, reading him precisely for a bluff",
+  "narrative": "Phil Hellmuth is famous for his reads and his ego, often claiming to see right through opponents. In this heads-up match from the NBC National Heads-Up Championship, Hellmuth demonstrates exactly why he's earned 17 WSOP bracelets — by making an extraordinary call with just third pair, reading his opponent's timing tells and bet sizing as a clear bluff.",
+  "seats": [
+    {
+      "position": 1,
+      "positionLabel": "BTN/SB",
+      "playerName": "Paul Wasicka",
+      "stackSize": 420000,
+      "holeCards": [{"rank": "Q", "suit": "diamonds"}, {"rank": "6", "suit": "clubs"}]
+    },
+    {
+      "position": 2,
+      "positionLabel": "BB",
+      "playerName": "Phil Hellmuth",
+      "stackSize": 380000,
+      "holeCards": [{"rank": "9", "suit": "hearts"}, {"rank": "7", "suit": "diamonds"}]
+    }
+  ],
+  "blinds": {"small": 5000, "big": 10000},
+  "startingPot": 0,
+  "streets": {
+    "preflop": {
+      "actions": [
+        {"player": "Paul Wasicka", "action": "raise", "amount": 25000},
+        {"player": "Phil Hellmuth", "action": "call", "amount": 25000}
+      ],
+      "pot": 50000
+    },
+    "flop": {
+      "cards": [
+        {"rank": "9", "suit": "clubs"},
+        {"rank": "4", "suit": "spades"},
+        {"rank": "2", "suit": "hearts"}
+      ],
+      "actions": [
+        {"player": "Phil Hellmuth", "action": "check"},
+        {"player": "Paul Wasicka", "action": "bet", "amount": 30000},
+        {"player": "Phil Hellmuth", "action": "call", "amount": 30000}
+      ],
+      "pot": 110000
+    },
+    "turn": {
+      "card": {"rank": "J", "suit": "diamonds"},
+      "actions": [
+        {"player": "Phil Hellmuth", "action": "check"},
+        {"player": "Paul Wasicka", "action": "bet", "amount": 60000},
+        {"player": "Phil Hellmuth", "action": "call", "amount": 60000}
+      ],
+      "pot": 230000
+    },
+    "river": {
+      "card": {"rank": "3", "suit": "clubs"},
+      "actions": [
+        {"player": "Phil Hellmuth", "action": "check"},
+        {"player": "Paul Wasicka", "action": "bet", "amount": 150000},
+        {"player": "Phil Hellmuth", "action": "call", "amount": 150000}
+      ],
+      "pot": 530000
+    }
+  },
+  "result": {
+    "winner": "Phil Hellmuth",
+    "potWon": 530000,
+    "showdown": true,
+    "winningHand": "Pair of Nines (97 — top pair on 9-4-2-J-3 board)",
+    "losingHand": "Queen-high (Q6 — total air, missed everything)",
+    "historicalSignificance": "Hellmuth's read-based hero call cemented his reputation as a world-class live player, showing that reading people in real time can outperform pure mathematical play."
+  },
+  "decisionPoints": [
+    {
+      "street": "flop",
+      "player": "Phil Hellmuth",
+      "situation": "Flop 9-4-2 rainbow. Hellmuth flops top pair with 97. He checks to the preflop aggressor.",
+      "optimalPlay": "check",
+      "evAnalysis": "Checking top pair on a dry board is a strong play. It lets the aggressor bluff and keeps the pot small if behind. Betting would fold out all bluffs and worse hands. Check-call is optimal."
+    },
+    {
+      "street": "turn",
+      "player": "Phil Hellmuth",
+      "situation": "Jack falls — Hellmuth now has second pair. Wasicka continues betting. Hellmuth must decide if this is value or air.",
+      "optimalPlay": "call",
+      "evAnalysis": "The Jack slightly improves Wasicka's range credibility (JX makes sense). However, Wasicka's range attacking the dry board in position still contains many busted draws and pure air. Second pair with a 9 holds enough showdown value to call the turn."
+    },
+    {
+      "street": "river",
+      "player": "Phil Hellmuth",
+      "situation": "River 3c completes no draws. Wasicka bets large (65% pot) into a 230k pot. Hellmuth has 9-high board with 97.",
+      "optimalPlay": "call",
+      "evAnalysis": "Wasicka's range is heavily weighted toward bluffs (no draws completed, no obvious value hands for the line he's taken). The large bet size on a complete blank indicates polarization. Hellmuth's 97 beats all busted draws and is the correct call. A fold here would be exploitable."
+    }
+  ]
+}

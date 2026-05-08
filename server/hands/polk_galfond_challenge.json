@@ -1,0 +1,100 @@
+{
+  "id": "polk_galfond_challenge",
+  "title": "Polk vs Galfond: The PLO Showdown",
+  "event": "2020 Galfond Challenge - Run It Once Poker (PLO $100/$200)",
+  "description": "Doug Polk and Phil Galfond clash in a critical PLO hand during their high-profile challenge match",
+  "narrative": "Phil Galfond is widely considered the greatest Pot Limit Omaha player of all time. When Doug Polk, a NLHE specialist and poker content creator, accepted his challenge, few gave Polk a chance. This hand illustrates the complexity of high-stakes PLO — Polk makes an aggressive line with a semi-bluff that runs into Galfond's monster, but the play was theoretically sound given the board texture and ranges.",
+  "seats": [
+    {
+      "position": 1,
+      "positionLabel": "BTN/SB",
+      "playerName": "Doug Polk",
+      "stackSize": 52000,
+      "holeCards": [
+        {"rank": "A", "suit": "hearts"},
+        {"rank": "K", "suit": "clubs"},
+        {"rank": "J", "suit": "spades"},
+        {"rank": "T", "suit": "diamonds"}
+      ]
+    },
+    {
+      "position": 2,
+      "positionLabel": "BB",
+      "playerName": "Phil Galfond",
+      "stackSize": 48000,
+      "holeCards": [
+        {"rank": "Q", "suit": "clubs"},
+        {"rank": "Q", "suit": "hearts"},
+        {"rank": "J", "suit": "clubs"},
+        {"rank": "9", "suit": "hearts"}
+      ]
+    }
+  ],
+  "blinds": {"small": 100, "big": 200},
+  "startingPot": 0,
+  "streets": {
+    "preflop": {
+      "actions": [
+        {"player": "Doug Polk", "action": "raise", "amount": 600},
+        {"player": "Phil Galfond", "action": "3bet", "amount": 1800},
+        {"player": "Doug Polk", "action": "call", "amount": 1800}
+      ],
+      "pot": 3600
+    },
+    "flop": {
+      "cards": [
+        {"rank": "Q", "suit": "spades"},
+        {"rank": "T", "suit": "hearts"},
+        {"rank": "8", "suit": "clubs"}
+      ],
+      "actions": [
+        {"player": "Phil Galfond", "action": "bet", "amount": 3600},
+        {"player": "Doug Polk", "action": "raise", "amount": 14400},
+        {"player": "Phil Galfond", "action": "reraise", "amount": 46200},
+        {"player": "Doug Polk", "action": "call", "amount": 31800}
+      ],
+      "pot": 50400
+    },
+    "turn": {
+      "card": {"rank": "2", "suit": "spades"},
+      "actions": [],
+      "pot": 50400
+    },
+    "river": {
+      "card": {"rank": "5", "suit": "diamonds"},
+      "actions": [],
+      "pot": 50400
+    }
+  },
+  "result": {
+    "winner": "Phil Galfond",
+    "potWon": 50400,
+    "showdown": true,
+    "winningHand": "Top Set of Queens (QQQ-T-8 — flopped top set with wrap and flush draw)",
+    "losingHand": "Broadway wrap + backdoor flush draw (AKJT — wrap draw to many straights, no equity vs set)",
+    "historicalSignificance": "Galfond ultimately won the challenge, validating his status as the world's greatest PLO player. Polk's aggressive approach was correct in theory but ran into Galfond's well-concealed monster."
+  },
+  "decisionPoints": [
+    {
+      "street": "flop",
+      "player": "Doug Polk",
+      "situation": "Polk holds AKJTo on a Q-T-8 rainbow board — a massive wrap draw (J97, J9, K9J, K9, AJ9 — many straight combinations). Galfond continuation bets.",
+      "optimalPlay": "raise",
+      "evAnalysis": "AKJT on Q-T-8 has enormous wrap equity in PLO. Polk can make straights with K, J, 9, 7 for multiple nut straight combinations. With ~50% raw equity against most of Galfond's range (excluding sets), raising to build the pot with a draw is theoretically correct."
+    },
+    {
+      "street": "flop",
+      "player": "Phil Galfond",
+      "situation": "Galfond has top set (QQ) with a J9 combo draw — the absolute monster on this board. Polk raises. Galfond 3-bets pot.",
+      "optimalPlay": "3bet",
+      "evAnalysis": "With top set + straight draw + backdoor flush draw, Galfond has ~70% equity vs Polk's drawing hands. Pot-committing on the flop is mandatory — getting it in as a 70-30 favorite in a $50k pot is a massive EV+ play."
+    },
+    {
+      "street": "flop",
+      "player": "Doug Polk",
+      "situation": "After Galfond 3-bets, Polk is facing an all-in decision with his wrap draw.",
+      "optimalPlay": "call",
+      "evAnalysis": "Polk's wrap draw has roughly 40-45% equity against Galfond's range (which includes sets, two-pair + draws, and strong made hands). He's a slight dog but with the remaining ~$32k to call into a ~$50k pot, the pot odds justify calling. Folding equity draws in PLO with this much equity is too nitty."
+    }
+  ]
+}

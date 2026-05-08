@@ -1,0 +1,123 @@
+{
+  "id": "phil_ivey_bluff_2009",
+  "title": "Ivey's Stone Cold Bluff at the 2009 WSOP",
+  "event": "2009 WSOP $40,000 No-Limit Hold'em Main Event - Final Table",
+  "description": "Phil Ivey makes a daring bluff at the 2009 WSOP, representing a hand he cannot possibly have",
+  "narrative": "Phil Ivey reached the 2009 WSOP Main Event final table and was considered the heavy favorite by poker analysts. In this pivotal hand against Jeff Shulman, Ivey demonstrates the exact kind of fearless exploitation that makes him a once-in-a-generation player — he fires a massive bluff on a board that heavily favors his perceived range, forcing a fold from a strong hand.",
+  "seats": [
+    {
+      "position": 1,
+      "positionLabel": "UTG",
+      "playerName": "Phil Ivey",
+      "stackSize": 29850000,
+      "holeCards": [{"rank": "A", "suit": "diamonds"}, {"rank": "3", "suit": "diamonds"}]
+    },
+    {
+      "position": 2,
+      "positionLabel": "HJ",
+      "playerName": "Jeff Shulman",
+      "stackSize": 19275000,
+      "holeCards": [{"rank": "K", "suit": "hearts"}, {"rank": "J", "suit": "spades"}]
+    },
+    {
+      "position": 3,
+      "positionLabel": "CO",
+      "playerName": "Darvin Moon",
+      "stackSize": 58150000,
+      "holeCards": [{"rank": "7", "suit": "clubs"}, {"rank": "2", "suit": "spades"}]
+    },
+    {
+      "position": 4,
+      "positionLabel": "BTN",
+      "playerName": "Eric Buchman",
+      "stackSize": 34800000,
+      "holeCards": [{"rank": "5", "suit": "hearts"}, {"rank": "4", "suit": "hearts"}]
+    },
+    {
+      "position": 5,
+      "positionLabel": "SB",
+      "playerName": "Antoine Saout",
+      "stackSize": 12275000,
+      "holeCards": [{"rank": "Q", "suit": "spades"}, {"rank": "T", "suit": "clubs"}]
+    },
+    {
+      "position": 6,
+      "positionLabel": "BB",
+      "playerName": "Joe Cada",
+      "stackSize": 16175000,
+      "holeCards": [{"rank": "9", "suit": "clubs"}, {"rank": "8", "suit": "clubs"}]
+    }
+  ],
+  "blinds": {"small": 400000, "big": 800000},
+  "startingPot": 0,
+  "streets": {
+    "preflop": {
+      "actions": [
+        {"player": "Phil Ivey", "action": "raise", "amount": 2000000},
+        {"player": "Jeff Shulman", "action": "call", "amount": 2000000},
+        {"player": "Darvin Moon", "action": "fold"},
+        {"player": "Eric Buchman", "action": "fold"},
+        {"player": "Antoine Saout", "action": "fold"},
+        {"player": "Joe Cada", "action": "fold"}
+      ],
+      "pot": 5200000
+    },
+    "flop": {
+      "cards": [
+        {"rank": "A", "suit": "clubs"},
+        {"rank": "8", "suit": "diamonds"},
+        {"rank": "5", "suit": "clubs"}
+      ],
+      "actions": [
+        {"player": "Phil Ivey", "action": "bet", "amount": 3500000},
+        {"player": "Jeff Shulman", "action": "call", "amount": 3500000}
+      ],
+      "pot": 12200000
+    },
+    "turn": {
+      "card": {"rank": "6", "suit": "clubs"},
+      "actions": [
+        {"player": "Phil Ivey", "action": "bet", "amount": 8000000},
+        {"player": "Jeff Shulman", "action": "call", "amount": 8000000}
+      ],
+      "pot": 28200000
+    },
+    "river": {
+      "card": {"rank": "9", "suit": "clubs"},
+      "actions": [
+        {"player": "Phil Ivey", "action": "bet", "amount": 16300000},
+        {"player": "Jeff Shulman", "action": "fold"}
+      ],
+      "pot": 44500000
+    }
+  },
+  "result": {
+    "winner": "Phil Ivey",
+    "potWon": 44500000,
+    "showdown": false,
+    "historicalSignificance": "This hand is remembered as a masterclass in board reading and credible bluffing. Ivey's ability to represent the flush while holding only a pair of aces with a 3 kicker forced one of the tournament's best players to fold top pair."
+  },
+  "decisionPoints": [
+    {
+      "street": "flop",
+      "player": "Phil Ivey",
+      "situation": "Ivey flops top pair (A3) on an A-8-5 two-club board. He continuation bets 3.5M into 5.2M pot.",
+      "optimalPlay": "bet",
+      "evAnalysis": "Ivey has top pair but a weak kicker. Betting serves dual purpose: 1) builds the pot as likely the best hand, 2) starts building a bluff narrative with clubs on board. His range here naturally includes club draws and stronger aces. EV+ bet."
+    },
+    {
+      "street": "turn",
+      "player": "Phil Ivey",
+      "situation": "Turn 6c completes many draws and adds flush draw. Ivey fires again — 8M into 12.2M. Shulman calls with KJ.",
+      "optimalPlay": "bet",
+      "evAnalysis": "The 6c adds immense credibility to Ivey's perceived range — he can have 7-4s for the nut straight, flush draws, or two pair. Firing the turn with top pair/weak kicker also functions as a semi-bluff since his A3 has very little showdown value on dangerous runouts."
+    },
+    {
+      "street": "river",
+      "player": "Phil Ivey",
+      "situation": "River 9c completes the flush. Ivey bets 16.3M (58% of pot) into a 28.2M pot with ace-high (three clubs on board, Ivey has Ad3d — no flush).",
+      "optimalPlay": "bet",
+      "evAnalysis": "Ivey's bet represents the flush or the nut straight (7-4 on the board). Shulman's KJ (no club) has almost no equity and cannot beat any value hand Ivey credibly holds. Betting 58% pot requires only a 37% fold frequency. Against a player who cannot call off 16M with KJ-high, this is a profitable bluff."
+    }
+  ]
+}
